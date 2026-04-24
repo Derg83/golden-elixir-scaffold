@@ -8,37 +8,37 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    /* Warm, einladende editorial palette */
-    --background: 38 30% 96%;        /* cremiges off-white */
-    --foreground: 25 20% 14%;        /* warmes holzkohle */
+    /* Premium editorial light palette — AG1 / Hims / Aesop */
+    --background: 43 33% 96%;        /* #F8F6F1 warm off-white */
+    --foreground: 0 0% 4%;           /* #0A0A0A near-black */
 
-    --surface: 35 25% 92%;           /* sanftes sand */
-    --surface-foreground: 25 20% 14%;
+    --surface: 45 13% 93%;           /* #EFEFEA secondary surface */
+    --surface-foreground: 0 0% 4%;
 
-    --card: 38 30% 96%;
-    --card-foreground: 25 20% 14%;
+    --card: 45 13% 93%;              /* #EFEFEA */
+    --card-foreground: 0 0% 4%;
 
-    --popover: 38 30% 97%;
-    --popover-foreground: 25 20% 14%;
+    --popover: 43 33% 96%;
+    --popover-foreground: 0 0% 4%;
 
-    --primary: 25 20% 14%;           /* dunkles warmes braun-schwarz */
-    --primary-foreground: 38 30% 96%;
+    --primary: 0 0% 4%;              /* #0A0A0A CTA */
+    --primary-foreground: 0 0% 100%; /* white text on CTA */
 
-    --secondary: 35 25% 90%;
-    --secondary-foreground: 25 20% 14%;
+    --secondary: 45 13% 93%;         /* #EFEFEA */
+    --secondary-foreground: 0 0% 4%;
 
-    --muted: 33 18% 88%;
-    --muted-foreground: 28 12% 38%;
+    --muted: 45 13% 93%;
+    --muted-foreground: 0 0% 38%;    /* refined gray for body */
 
-    --accent: 14 55% 52%;            /* sanfter terrakotta */
-    --accent-foreground: 38 30% 96%;
+    --accent: 44 53% 54%;            /* #C9A84C muted gold */
+    --accent-foreground: 0 0% 4%;
 
     --destructive: 0 62% 45%;
-    --destructive-foreground: 38 30% 96%;
+    --destructive-foreground: 0 0% 100%;
 
-    --border: 30 18% 82%;
-    --input: 30 18% 82%;
-    --ring: 25 20% 14%;
+    --border: 42 11% 86%;            /* #E0DED8 subtle border */
+    --input: 42 11% 86%;
+    --ring: 0 0% 4%;
 
     --radius: 0.125rem;
 
