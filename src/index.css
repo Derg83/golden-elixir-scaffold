@@ -8,35 +8,39 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    /* Premium dark editorial palette */
+    --background: 0 0% 4%;          /* #0A0A0A */
+    --foreground: 40 30% 92%;       /* warm bone */
 
-    --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --surface: 36 12% 10%;          /* secondary dark surface */
+    --surface-foreground: 40 30% 92%;
 
-    --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
+    --card: 36 12% 8%;
+    --card-foreground: 40 30% 92%;
 
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
+    --popover: 0 0% 6%;
+    --popover-foreground: 40 30% 92%;
 
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    --primary: 40 35% 88%;          /* bone / off-white */
+    --primary-foreground: 0 0% 4%;
 
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
+    --secondary: 36 12% 12%;
+    --secondary-foreground: 40 30% 92%;
 
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    --muted: 36 8% 14%;
+    --muted-foreground: 40 8% 60%;
 
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
+    --accent: 28 45% 55%;           /* warm tan accent */
+    --accent-foreground: 0 0% 4%;
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
+    --destructive: 0 62% 45%;
+    --destructive-foreground: 40 30% 92%;
 
-    --radius: 0.5rem;
+    --border: 40 10% 18%;
+    --input: 40 10% 18%;
+    --ring: 40 35% 88%;
+
+    --radius: 0.125rem;
 
     --sidebar-background: 0 0% 98%;
 
