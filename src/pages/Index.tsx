@@ -11,18 +11,36 @@ const products = [
     tagline: "Tägliche Kraft. Klare Fokussierung.",
     price: "44 €",
     image: productCreatine,
+    role: "Morgen",
+    benefits: [
+      "5 g Kreatin Monohydrat pro Portion",
+      "Mehr Kraft & Volumen im Training",
+      "Klare mentale Fokussierung",
+    ],
   },
   {
     name: "Ashwagandha",
     tagline: "Stress runter. Ruhe rauf.",
     price: "38 €",
     image: productAshwagandha,
+    role: "Abend",
+    benefits: [
+      "600 mg KSM-66® pro Kapsel",
+      "Reduziert Cortisol nachweislich",
+      "Tieferer, erholsamer Schlaf",
+    ],
   },
   {
     name: "Spirulina",
     tagline: "Reines Grün. Voller Nährstoffe.",
     price: "36 €",
     image: productSpirulina,
+    role: "Mittag",
+    benefits: [
+      "65 % pflanzliches Protein",
+      "Eisen, B12 & Antioxidantien",
+      "Stabile Energie ohne Crash",
+    ],
   },
 ];
 
