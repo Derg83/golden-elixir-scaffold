@@ -208,33 +208,114 @@ const Index = () => {
             ))}
           </div>
 
-          {/* Bundle hint under products */}
-          <div className="mt-12 flex flex-col items-start justify-between gap-6 border border-border bg-surface p-8 md:flex-row md:items-center md:p-10">
-            <div className="max-w-xl">
-              <p className="mb-2 font-mono text-[10px] uppercase tracking-[0.2em] text-accent">
-                Empfohlen
-              </p>
-              <p className="font-display text-2xl font-light leading-snug text-foreground md:text-3xl">
-                Alle drei zusammen — als <span className="italic text-accent">Tagesstack</span>{" "}
-                für {formatPrice(BUNDLE_PRICE)} statt {formatPrice(BUNDLE_REGULAR)}.
-              </p>
+        </div>
+      </section>
+
+      {/* TAGESSTACK BUNDLE — standalone */}
+      <section id="bundle" className="border-b border-border/60 bg-surface">
+        <div className="mx-auto max-w-7xl px-6 py-24 md:py-32">
+          <div className="grid grid-cols-1 gap-16 md:grid-cols-12 md:gap-20">
+            {/* LEFT — Visual stack of products */}
+            <div className="md:col-span-6">
+              <div className="grid grid-cols-3 gap-px bg-border">
+                {products.map((p) => (
+                  <Link
+                    key={p.slug}
+                    to={`/product/${p.slug}`}
+                    className="group aspect-[3/4] overflow-hidden bg-background"
+                  >
+                    <img
+                      src={p.image}
+                      alt={p.name}
+                      loading="lazy"
+                      className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    />
+                  </Link>
+                ))}
+              </div>
+              <div className="mt-px grid grid-cols-3 gap-px bg-border">
+                {products.map((p) => (
+                  <div key={p.slug} className="bg-background p-4 md:p-5">
+                    <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-accent">
+                      {p.role}
+                    </p>
+                    <p className="mt-2 text-xs leading-snug text-foreground md:text-sm">
+                      {p.name}
+                    </p>
+                  </div>
+                ))}
+              </div>
             </div>
-            <div className="flex flex-wrap gap-3">
-              <Button
-                onClick={() => addBundle(1)}
-                size="lg"
-                className="rounded-none bg-foreground px-8 text-xs uppercase tracking-[0.25em] text-background transition-colors hover:bg-accent hover:text-foreground"
-              >
-                Bundle in den Warenkorb
-              </Button>
-              <Button
-                asChild
-                size="lg"
-                variant="outline"
-                className="rounded-none border-border bg-transparent px-6 text-xs uppercase tracking-[0.25em] text-foreground hover:bg-foreground hover:text-background"
-              >
-                <Link to="/bundle">Mehr erfahren</Link>
-              </Button>
+
+            {/* RIGHT — Offer */}
+            <div className="flex flex-col justify-center md:col-span-6">
+              <p className="mb-6 text-xs uppercase tracking-[0.35em] text-muted-foreground">
+                Edition Bundle — 30 Tage
+              </p>
+              <h2 className="font-display text-4xl font-light leading-[1.05] tracking-tight text-foreground md:text-6xl">
+                Der komplette <br />
+                <span className="italic text-accent">Tagesstack.</span>
+              </h2>
+              <p className="mt-8 max-w-lg text-base leading-relaxed text-muted-foreground">
+                Kreatin am Morgen, Spirulina am Mittag, Ashwagandha am Abend.
+                Ein durchdachtes Protokoll für 30 Tage — als Bundle{" "}
+                {formatPrice(BUNDLE_SAVINGS)} günstiger als der Einzelkauf.
+              </p>
+
+              {/* What's included — line items */}
+              <ul className="mt-10 space-y-4 border-t border-border pt-8">
+                {products.map((p) => (
+                  <li
+                    key={p.slug}
+                    className="flex items-center justify-between gap-4 text-sm"
+                  >
+                    <div className="flex items-center gap-3">
+                      <span className="h-px w-3 bg-accent" />
+                      <span className="text-foreground">{p.name}</span>
+                      <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground">
+                        {p.role}
+                      </span>
+                    </div>
+                    <span className="font-mono text-muted-foreground line-through">
+                      {formatPrice(p.price)}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+
+              {/* Price block */}
+              <div className="mt-8 border-t border-border pt-8">
+                <div className="flex items-baseline gap-4">
+                  <p className="font-display text-5xl font-light text-foreground md:text-6xl">
+                    {formatPrice(BUNDLE_PRICE)}
+                  </p>
+                  <p className="font-mono text-sm text-muted-foreground line-through">
+                    {formatPrice(BUNDLE_REGULAR)}
+                  </p>
+                  <span className="ml-auto border border-accent/40 px-3 py-1 font-mono text-[10px] uppercase tracking-[0.2em] text-accent">
+                    − {formatPrice(BUNDLE_SAVINGS)} sparen
+                  </span>
+                </div>
+                <p className="mt-3 font-mono text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
+                  Kostenloser Versand · 60 Tage Garantie · Jederzeit kündbar
+                </p>
+              </div>
+
+              <div className="mt-10 flex flex-wrap items-center gap-4">
+                <Button
+                  onClick={() => addBundle(1)}
+                  size="lg"
+                  className="rounded-none bg-foreground px-8 text-xs uppercase tracking-[0.25em] text-background transition-colors hover:bg-accent hover:text-foreground"
+                >
+                  Bundle in den Warenkorb
+                </Button>
+                <Link
+                  to="/bundle"
+                  className="text-xs uppercase tracking-[0.25em] text-muted-foreground underline-offset-8 transition-colors hover:text-foreground hover:underline"
+                >
+                  Mehr erfahren →
+                </Link>
+              </div>
             </div>
           </div>
         </div>
