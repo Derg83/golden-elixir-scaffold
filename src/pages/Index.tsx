@@ -72,6 +72,81 @@ const benefits = [
   },
 ];
 
+const audiences = [
+  {
+    id: "profis",
+    kicker: "Profis",
+    title: "Für Berufstätige",
+    intro:
+      "Lange Tage, hohe Erwartungen, kein Raum für Nebel im Kopf. Klarheit ist kein Luxus, sondern Werkzeug.",
+    image: audienceProfessional,
+    alt: "Professional am Schreibtisch im Büro",
+    recommended: "Kreatin · Ashwagandha",
+    faqs: [
+      {
+        q: "Hilft mir das wirklich gegen den Nachmittagscrash?",
+        a: "Ja. Kreatin unterstützt die ATP-Versorgung im Gehirn, was sich besonders bei mentaler Müdigkeit bemerkbar macht. In Kombination mit Ashwagandha bleibt das Cortisollevel stabiler — du hast weniger Energietäler.",
+      },
+      {
+        q: "Macht Ashwagandha mich nicht müde im Meeting?",
+        a: "Nein. Ashwagandha ist ein Adaptogen, kein Sedativum. Es senkt überhöhten Stress, ohne dich auszuknocken. Viele berichten von ruhigerem Fokus statt Schläfrigkeit.",
+      },
+      {
+        q: "Wann sollte ich es nehmen?",
+        a: "Kreatin morgens mit dem ersten Glas Wasser. Ashwagandha am Abend, etwa eine Stunde vor dem Schlaf — das verbessert auch die Schlafqualität.",
+      },
+    ],
+  },
+  {
+    id: "athleten",
+    kicker: "Athleten",
+    title: "Für Athleten",
+    intro:
+      "Wenn jede Wiederholung, jede Erholung, jeder Wettkampftag zählt. Hier sind Grundlagen kein Beiwerk, sondern Pflicht.",
+    image: audienceAthlete,
+    alt: "Athlet beim Laufen mit Sportbrille",
+    recommended: "Kreatin · Spirulina",
+    faqs: [
+      {
+        q: "Bringt Kreatin auch für Ausdauersportler etwas?",
+        a: "Definitiv. Studien zeigen Vorteile bei Sprintphasen, Bergaufintervallen und der Erholung zwischen Einheiten. Selbst Marathonläufer profitieren von der besseren Glykogenspeicherung.",
+      },
+      {
+        q: "Warum Spirulina statt klassischem Multivitamin?",
+        a: "Spirulina liefert bioverfügbares Eisen, B-Vitamine und Antioxidantien in einer ganzheitlichen Matrix. Gerade bei hohem Trainingsvolumen ist die natürliche Form besser absorbierbar als isolierte Synthetika.",
+      },
+      {
+        q: "Ist es im Wettkampf erlaubt?",
+        a: "Ja. Alle Inhaltsstoffe sind WADA-konform und werden zusätzlich durch Drittpartei auf Verunreinigungen getestet. Jede Charge ist rückverfolgbar.",
+      },
+    ],
+  },
+  {
+    id: "enthusiasten",
+    kicker: "Enthusiasten",
+    title: "Für Fitness-Enthusiasten",
+    intro:
+      "Du trainierst nicht für Medaillen — du trainierst, um besser zu leben. Energie, Schlaf, Regeneration: die Basis für alles andere.",
+    image: audienceEnthusiast,
+    alt: "Person bei Yoga-Meditation zuhause",
+    recommended: "Spirulina · Ashwagandha",
+    faqs: [
+      {
+        q: "Brauche ich das, wenn ich nur 3-mal pro Woche trainiere?",
+        a: "Gerade dann. Wer nicht 24/7 optimiert, profitiert am meisten von einer soliden Basis. Spirulina deckt Lücken in der Ernährung, Ashwagandha hilft bei Schlaf und Regeneration zwischen den Einheiten.",
+      },
+      {
+        q: "Wie schnell merke ich etwas?",
+        a: "Schlafqualität oft in der ersten Woche. Energie- und Stimmungseffekte nach 2–4 Wochen. Trainingsleistung mit Kreatin nach etwa 14 Tagen konsistenter Einnahme.",
+      },
+      {
+        q: "Kann ich alle drei kombinieren?",
+        a: "Ja, sie sind genau dafür entwickelt. Keine Wechselwirkungen, klare Dosierungen. Viele unserer Kunden nehmen den kompletten Stack als tägliche Routine.",
+      },
+    ],
+  },
+];
+
 const Index = () => {
   return (
     <div className="min-h-screen bg-background text-foreground font-sans antialiased">
