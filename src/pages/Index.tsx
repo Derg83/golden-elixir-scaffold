@@ -1,8 +1,12 @@
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import productCreatine from "@/assets/product-creatine.jpg";
 import productAshwagandha from "@/assets/product-ashwagandha.jpg";
 import productSpirulina from "@/assets/product-spirulina.jpg";
+import audienceProfessional from "@/assets/audience-professional.jpg";
+import audienceAthlete from "@/assets/audience-athlete.jpg";
+import audienceEnthusiast from "@/assets/audience-enthusiast.jpg";
 
 const products = [
   {
@@ -65,6 +69,81 @@ const benefits = [
         <path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18" />
       </svg>
     ),
+  },
+];
+
+const audiences = [
+  {
+    id: "profis",
+    kicker: "Profis",
+    title: "Für Berufstätige",
+    intro:
+      "Lange Tage, hohe Erwartungen, kein Raum für Nebel im Kopf. Klarheit ist kein Luxus, sondern Werkzeug.",
+    image: audienceProfessional,
+    alt: "Professional am Schreibtisch im Büro",
+    recommended: "Kreatin · Ashwagandha",
+    faqs: [
+      {
+        q: "Hilft mir das wirklich gegen den Nachmittagscrash?",
+        a: "Ja. Kreatin unterstützt die ATP-Versorgung im Gehirn, was sich besonders bei mentaler Müdigkeit bemerkbar macht. In Kombination mit Ashwagandha bleibt das Cortisollevel stabiler — du hast weniger Energietäler.",
+      },
+      {
+        q: "Macht Ashwagandha mich nicht müde im Meeting?",
+        a: "Nein. Ashwagandha ist ein Adaptogen, kein Sedativum. Es senkt überhöhten Stress, ohne dich auszuknocken. Viele berichten von ruhigerem Fokus statt Schläfrigkeit.",
+      },
+      {
+        q: "Wann sollte ich es nehmen?",
+        a: "Kreatin morgens mit dem ersten Glas Wasser. Ashwagandha am Abend, etwa eine Stunde vor dem Schlaf — das verbessert auch die Schlafqualität.",
+      },
+    ],
+  },
+  {
+    id: "athleten",
+    kicker: "Athleten",
+    title: "Für Athleten",
+    intro:
+      "Wenn jede Wiederholung, jede Erholung, jeder Wettkampftag zählt. Hier sind Grundlagen kein Beiwerk, sondern Pflicht.",
+    image: audienceAthlete,
+    alt: "Athlet beim Laufen mit Sportbrille",
+    recommended: "Kreatin · Spirulina",
+    faqs: [
+      {
+        q: "Bringt Kreatin auch für Ausdauersportler etwas?",
+        a: "Definitiv. Studien zeigen Vorteile bei Sprintphasen, Bergaufintervallen und der Erholung zwischen Einheiten. Selbst Marathonläufer profitieren von der besseren Glykogenspeicherung.",
+      },
+      {
+        q: "Warum Spirulina statt klassischem Multivitamin?",
+        a: "Spirulina liefert bioverfügbares Eisen, B-Vitamine und Antioxidantien in einer ganzheitlichen Matrix. Gerade bei hohem Trainingsvolumen ist die natürliche Form besser absorbierbar als isolierte Synthetika.",
+      },
+      {
+        q: "Ist es im Wettkampf erlaubt?",
+        a: "Ja. Alle Inhaltsstoffe sind WADA-konform und werden zusätzlich durch Drittpartei auf Verunreinigungen getestet. Jede Charge ist rückverfolgbar.",
+      },
+    ],
+  },
+  {
+    id: "enthusiasten",
+    kicker: "Enthusiasten",
+    title: "Für Fitness-Enthusiasten",
+    intro:
+      "Du trainierst nicht für Medaillen — du trainierst, um besser zu leben. Energie, Schlaf, Regeneration: die Basis für alles andere.",
+    image: audienceEnthusiast,
+    alt: "Person bei Yoga-Meditation zuhause",
+    recommended: "Spirulina · Ashwagandha",
+    faqs: [
+      {
+        q: "Brauche ich das, wenn ich nur 3-mal pro Woche trainiere?",
+        a: "Gerade dann. Wer nicht 24/7 optimiert, profitiert am meisten von einer soliden Basis. Spirulina deckt Lücken in der Ernährung, Ashwagandha hilft bei Schlaf und Regeneration zwischen den Einheiten.",
+      },
+      {
+        q: "Wie schnell merke ich etwas?",
+        a: "Schlafqualität oft in der ersten Woche. Energie- und Stimmungseffekte nach 2–4 Wochen. Trainingsleistung mit Kreatin nach etwa 14 Tagen konsistenter Einnahme.",
+      },
+      {
+        q: "Kann ich alle drei kombinieren?",
+        a: "Ja, sie sind genau dafür entwickelt. Keine Wechselwirkungen, klare Dosierungen. Viele unserer Kunden nehmen den kompletten Stack als tägliche Routine.",
+      },
+    ],
   },
 ];
 
@@ -207,90 +286,55 @@ const Index = () => {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 gap-px bg-border md:grid-cols-3">
-            {/* Berufstätige */}
-            <div className="bg-background p-8 md:p-10">
-              <p className="font-mono text-[10px] uppercase tracking-[0.25em] text-accent">01 / Profis</p>
-              <h3 className="mt-6 font-display text-2xl font-light text-foreground">
-                Für Berufstätige
-              </h3>
-              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                Lange Tage, hohe Erwartungen, kein Raum für Nebel im Kopf.
-              </p>
-              <ul className="mt-8 space-y-4 text-sm text-foreground">
-                <li className="flex gap-3">
-                  <span className="font-mono text-[10px] text-muted-foreground">↳</span>
-                  <span><span className="text-foreground">Mentale Klarheit</span> für komplexe Entscheidungen unter Druck.</span>
-                </li>
-                <li className="flex gap-3">
-                  <span className="font-mono text-[10px] text-muted-foreground">↳</span>
-                  <span><span className="text-foreground">Stress-Resilienz</span> nach 10-Stunden-Tagen ohne Burnout-Spirale.</span>
-                </li>
-                <li className="flex gap-3">
-                  <span className="font-mono text-[10px] text-muted-foreground">↳</span>
-                  <span><span className="text-foreground">Stabile Energie</span> ohne den Kaffee-Crash am Nachmittag.</span>
-                </li>
-              </ul>
-              <p className="mt-8 border-t border-border pt-6 font-mono text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
-                Empfohlen: Kreatin · Ashwagandha
-              </p>
-            </div>
+          <div className="space-y-px bg-border">
+            {audiences.map((a, i) => (
+              <div key={a.id} className="grid grid-cols-1 gap-0 bg-background md:grid-cols-12">
+                <div className={`md:col-span-5 ${i % 2 === 1 ? "md:order-2" : ""}`}>
+                  <div className="aspect-[4/5] w-full overflow-hidden bg-surface md:aspect-auto md:h-full">
+                    <img
+                      src={a.image}
+                      alt={a.alt}
+                      loading="lazy"
+                      width={1024}
+                      height={1280}
+                      className="h-full w-full object-cover"
+                    />
+                  </div>
+                </div>
+                <div className="flex flex-col justify-center p-8 md:col-span-7 md:p-14">
+                  <p className="font-mono text-[10px] uppercase tracking-[0.25em] text-accent">
+                    {String(i + 1).padStart(2, "0")} / {a.kicker}
+                  </p>
+                  <h3 className="mt-6 font-display text-3xl font-light tracking-tight text-foreground md:text-4xl">
+                    {a.title}
+                  </h3>
+                  <p className="mt-3 max-w-lg text-sm leading-relaxed text-muted-foreground md:text-base">
+                    {a.intro}
+                  </p>
 
-            {/* Athleten */}
-            <div className="bg-background p-8 md:p-10">
-              <p className="font-mono text-[10px] uppercase tracking-[0.25em] text-accent">02 / Athleten</p>
-              <h3 className="mt-6 font-display text-2xl font-light text-foreground">
-                Für Athleten
-              </h3>
-              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                Wenn jede Wiederholung, jede Erholung, jeder Wettkampftag zählt.
-              </p>
-              <ul className="mt-8 space-y-4 text-sm text-foreground">
-                <li className="flex gap-3">
-                  <span className="font-mono text-[10px] text-muted-foreground">↳</span>
-                  <span><span className="text-foreground">Mehr Kraftleistung</span> durch klinisch dosiertes Kreatin-Monohydrat.</span>
-                </li>
-                <li className="flex gap-3">
-                  <span className="font-mono text-[10px] text-muted-foreground">↳</span>
-                  <span><span className="text-foreground">Schnellere Regeneration</span> zwischen Sessions und Wettkämpfen.</span>
-                </li>
-                <li className="flex gap-3">
-                  <span className="font-mono text-[10px] text-muted-foreground">↳</span>
-                  <span><span className="text-foreground">Cortisol im Griff</span> — weniger Übertraining, mehr Adaption.</span>
-                </li>
-              </ul>
-              <p className="mt-8 border-t border-border pt-6 font-mono text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
-                Empfohlen: Kreatin · Spirulina
-              </p>
-            </div>
+                  <Accordion type="single" collapsible className="mt-8 border-t border-border">
+                    {a.faqs.map((f, idx) => (
+                      <AccordionItem
+                        key={idx}
+                        value={`${a.id}-${idx}`}
+                        className="border-b border-border"
+                      >
+                        <AccordionTrigger className="py-5 text-left text-sm font-normal text-foreground hover:no-underline md:text-base">
+                          {f.q}
+                        </AccordionTrigger>
+                        <AccordionContent className="pb-5 text-sm leading-relaxed text-muted-foreground">
+                          {f.a}
+                        </AccordionContent>
+                      </AccordionItem>
+                    ))}
+                  </Accordion>
 
-            {/* Fitness Enthusiasten */}
-            <div className="bg-background p-8 md:p-10">
-              <p className="font-mono text-[10px] uppercase tracking-[0.25em] text-accent">03 / Enthusiasten</p>
-              <h3 className="mt-6 font-display text-2xl font-light text-foreground">
-                Für Fitness-Enthusiasten
-              </h3>
-              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                Du trainierst nicht für Medaillen — du trainierst, um besser zu leben.
-              </p>
-              <ul className="mt-8 space-y-4 text-sm text-foreground">
-                <li className="flex gap-3">
-                  <span className="font-mono text-[10px] text-muted-foreground">↳</span>
-                  <span><span className="text-foreground">Sichtbare Fortschritte</span> im Studio durch konsistente Versorgung.</span>
-                </li>
-                <li className="flex gap-3">
-                  <span className="font-mono text-[10px] text-muted-foreground">↳</span>
-                  <span><span className="text-foreground">Mehr Mikronährstoffe</span> für die, die nicht jeden Tag perfekt essen.</span>
-                </li>
-                <li className="flex gap-3">
-                  <span className="font-mono text-[10px] text-muted-foreground">↳</span>
-                  <span><span className="text-foreground">Besserer Schlaf</span> — die Basis jeder echten Transformation.</span>
-                </li>
-              </ul>
-              <p className="mt-8 border-t border-border pt-6 font-mono text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
-                Empfohlen: Spirulina · Ashwagandha
-              </p>
-            </div>
+                  <p className="mt-8 font-mono text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
+                    Empfohlen: {a.recommended}
+                  </p>
+                </div>
+              </div>
+            ))}
           </div>
         </div>
       </section>
