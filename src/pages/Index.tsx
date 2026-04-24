@@ -239,19 +239,52 @@ const Index = () => {
                 </div>
                 <div className="mt-8 flex items-start justify-between">
                   <div>
-                    <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground">
-                      N° {String(i + 1).padStart(3, "0")}
-                    </p>
+                    <div className="flex items-center gap-3">
+                      <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground">
+                        N° {String(i + 1).padStart(3, "0")}
+                      </p>
+                      <span className="border border-accent/40 px-2 py-0.5 font-mono text-[10px] uppercase tracking-[0.2em] text-accent">
+                        {p.role}
+                      </span>
+                    </div>
                     <h3 className="mt-2 font-display text-2xl font-light text-foreground">{p.name}</h3>
                     <p className="mt-1 text-sm text-muted-foreground">{p.tagline}</p>
                   </div>
                   <p className="font-mono text-sm text-foreground">{p.price}</p>
                 </div>
+                <ul className="mt-6 space-y-2 border-t border-border pt-5">
+                  {p.benefits.map((b) => (
+                    <li key={b} className="flex items-start gap-3 text-sm text-muted-foreground">
+                      <span className="mt-2 h-px w-3 shrink-0 bg-accent" />
+                      <span>{b}</span>
+                    </li>
+                  ))}
+                </ul>
                 <button className="mt-6 w-full border border-border py-3 text-xs uppercase tracking-[0.25em] text-foreground transition-colors hover:bg-foreground hover:text-background">
                   In den Warenkorb
                 </button>
               </article>
             ))}
+          </div>
+
+          {/* Bundle hint under products */}
+          <div className="mt-12 flex flex-col items-start justify-between gap-6 border border-border bg-surface p-8 md:flex-row md:items-center md:p-10">
+            <div className="max-w-xl">
+              <p className="mb-2 font-mono text-[10px] uppercase tracking-[0.2em] text-accent">
+                Empfohlen
+              </p>
+              <p className="font-display text-2xl font-light leading-snug text-foreground md:text-3xl">
+                Alle drei zusammen — als <span className="italic text-accent">Tagesstack</span>{" "}
+                für 88 € statt 118 €.
+              </p>
+            </div>
+            <Button
+              asChild
+              size="lg"
+              className="rounded-none bg-foreground px-8 text-xs uppercase tracking-[0.25em] text-background transition-colors hover:bg-accent hover:text-foreground"
+            >
+              <a href="#bundle">Bundle sichern →</a>
+            </Button>
           </div>
         </div>
       </section>
