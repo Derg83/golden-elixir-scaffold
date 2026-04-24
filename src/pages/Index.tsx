@@ -111,6 +111,17 @@ const bundleFaqs = [
 const Index = () => {
   return (
     <div className="min-h-screen bg-background text-foreground font-sans antialiased">
+      {/* ANNOUNCEMENT BAR */}
+      <div className="bg-foreground text-background">
+        <div className="mx-auto flex max-w-7xl items-center justify-center gap-3 px-6 py-2.5 text-[11px] uppercase tracking-[0.25em]">
+          <span className="hidden h-1.5 w-1.5 rounded-full bg-accent sm:block" />
+          <span>30 € sparen mit dem Tagesstack —</span>
+          <a href="#bundle" className="text-accent underline-offset-4 hover:underline">
+            Bundle ansehen →
+          </a>
+        </div>
+      </div>
+
       {/* NAV */}
       <header className="sticky top-0 z-50 border-b border-border/60 bg-background/80 backdrop-blur-xl">
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-6">
@@ -148,16 +159,28 @@ const Index = () => {
             <div className="mt-12 flex flex-wrap items-center gap-4">
               <Button
                 size="lg"
+                asChild
                 className="rounded-none bg-foreground px-8 text-xs uppercase tracking-[0.25em] text-background transition-colors hover:bg-accent hover:text-foreground"
               >
-                Kollektion ansehen
+                <a href="#bundle">Bundle sichern — 30 € sparen</a>
               </Button>
               <a
-                href="#science"
+                href="#products"
                 className="text-xs uppercase tracking-[0.25em] text-muted-foreground underline-offset-8 transition-colors hover:text-foreground hover:underline"
               >
-                Unsere Wissenschaft →
+                Einzelprodukte ansehen →
               </a>
+            </div>
+            <div className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-3 text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
+              <span className="flex items-center gap-2">
+                <span className="h-1 w-1 rounded-full bg-accent" /> 4.9 / 5 — 2.300+ Bewertungen
+              </span>
+              <span className="flex items-center gap-2">
+                <span className="h-1 w-1 rounded-full bg-accent" /> Versand 24 h
+              </span>
+              <span className="flex items-center gap-2">
+                <span className="h-1 w-1 rounded-full bg-accent" /> 60 Tage Garantie
+              </span>
             </div>
           </div>
           <div className="relative md:col-span-5">
