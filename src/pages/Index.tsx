@@ -402,6 +402,112 @@ const Index = () => {
         </div>
       </section>
 
+      {/* COMPARISON / PRICING */}
+      <section className="border-b border-border/60">
+        <div className="mx-auto max-w-6xl px-6 py-24 md:py-32">
+          <div className="mb-16 text-center">
+            <p className="mb-4 text-xs uppercase tracking-[0.35em] text-muted-foreground">
+              Wähle dein Format
+            </p>
+            <h2 className="font-display text-4xl font-light tracking-tight text-foreground md:text-5xl">
+              Drei Wege, <span className="italic text-accent">einen Stack</span> zu nehmen.
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 gap-px bg-border md:grid-cols-3">
+            {/* SINGLE */}
+            <div className="bg-background p-8 md:p-10">
+              <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground">Option A</p>
+              <h3 className="mt-3 font-display text-2xl font-light text-foreground">Einzelkauf</h3>
+              <p className="mt-2 text-sm text-muted-foreground">Ein Produkt, wenn du nur eines brauchst.</p>
+              <p className="mt-8 font-display text-4xl font-light text-foreground">ab 36 €</p>
+              <p className="mt-1 font-mono text-[11px] uppercase tracking-[0.2em] text-muted-foreground">pro Produkt</p>
+              <ul className="mt-8 space-y-3 border-t border-border pt-6 text-sm text-muted-foreground">
+                <li className="flex items-start gap-3"><span className="mt-2 h-px w-3 shrink-0 bg-border" /><span>1 Produkt deiner Wahl</span></li>
+                <li className="flex items-start gap-3"><span className="mt-2 h-px w-3 shrink-0 bg-border" /><span>Einmalige Lieferung</span></li>
+                <li className="flex items-start gap-3 opacity-50"><span className="mt-2 h-px w-3 shrink-0 bg-border" /><span>Kein Bundle-Rabatt</span></li>
+              </ul>
+              <a href="#products" className="mt-10 block w-full border border-border py-3 text-center text-xs uppercase tracking-[0.25em] text-foreground transition-colors hover:bg-foreground hover:text-background">
+                Produkte ansehen
+              </a>
+            </div>
+
+            {/* BUNDLE — highlighted */}
+            <div className="relative bg-background p-8 ring-1 ring-accent md:p-10">
+              <span className="absolute -top-3 left-1/2 -translate-x-1/2 bg-accent px-3 py-1 font-mono text-[10px] uppercase tracking-[0.2em] text-background">
+                Bestseller
+              </span>
+              <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-accent">Option B</p>
+              <h3 className="mt-3 font-display text-2xl font-light text-foreground">Tagesstack Bundle</h3>
+              <p className="mt-2 text-sm text-muted-foreground">Alle drei Produkte für 30 Tage.</p>
+              <div className="mt-8 flex items-baseline gap-3">
+                <p className="font-display text-4xl font-light text-foreground">88 €</p>
+                <p className="font-mono text-sm text-muted-foreground line-through">118 €</p>
+              </div>
+              <p className="mt-1 font-mono text-[11px] uppercase tracking-[0.2em] text-accent">30 € sparen — einmalig</p>
+              <ul className="mt-8 space-y-3 border-t border-border pt-6 text-sm text-muted-foreground">
+                <li className="flex items-start gap-3"><span className="mt-2 h-px w-3 shrink-0 bg-accent" /><span>Kreatin · Spirulina · Ashwagandha</span></li>
+                <li className="flex items-start gap-3"><span className="mt-2 h-px w-3 shrink-0 bg-accent" /><span>Komplettes 30-Tage-Protokoll</span></li>
+                <li className="flex items-start gap-3"><span className="mt-2 h-px w-3 shrink-0 bg-accent" /><span>Kostenloser Versand</span></li>
+              </ul>
+              <a href="#bundle" className="mt-10 block w-full bg-foreground py-3 text-center text-xs uppercase tracking-[0.25em] text-background transition-colors hover:bg-accent hover:text-foreground">
+                Bundle kaufen
+              </a>
+            </div>
+
+            {/* SUBSCRIPTION */}
+            <div className="bg-background p-8 md:p-10">
+              <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground">Option C</p>
+              <h3 className="mt-3 font-display text-2xl font-light text-foreground">Bundle im Abo</h3>
+              <p className="mt-2 text-sm text-muted-foreground">Monatlich, ohne Aufwand, jederzeit kündbar.</p>
+              <div className="mt-8 flex items-baseline gap-3">
+                <p className="font-display text-4xl font-light text-foreground">79,20 €</p>
+                <p className="font-mono text-sm text-muted-foreground">/ Monat</p>
+              </div>
+              <p className="mt-1 font-mono text-[11px] uppercase tracking-[0.2em] text-accent">10 % zusätzlich sparen</p>
+              <ul className="mt-8 space-y-3 border-t border-border pt-6 text-sm text-muted-foreground">
+                <li className="flex items-start gap-3"><span className="mt-2 h-px w-3 shrink-0 bg-accent" /><span>Pünktliche Nachlieferung</span></li>
+                <li className="flex items-start gap-3"><span className="mt-2 h-px w-3 shrink-0 bg-accent" /><span>Pausieren oder kündigen jederzeit</span></li>
+                <li className="flex items-start gap-3"><span className="mt-2 h-px w-3 shrink-0 bg-accent" /><span>Bevorzugter Zugang zu neuen Drops</span></li>
+              </ul>
+              <a href="#bundle" className="mt-10 block w-full border border-border py-3 text-center text-xs uppercase tracking-[0.25em] text-foreground transition-colors hover:bg-foreground hover:text-background">
+                Abo starten
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* FINAL CTA */}
+      <section className="border-b border-border/60 bg-foreground text-background">
+        <div className="mx-auto max-w-5xl px-6 py-24 text-center md:py-32">
+          <p className="mb-6 font-mono text-[11px] uppercase tracking-[0.35em] text-accent">
+            Letzter Schritt
+          </p>
+          <h2 className="font-display text-4xl font-light leading-[1.05] tracking-tight md:text-6xl">
+            Bereit für die <span className="italic text-accent">beste Version</span> deines Tages?
+          </h2>
+          <p className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-background/70">
+            Starte mit dem Tagesstack — 30 € sparen, kostenloser Versand, 60 Tage Geld-zurück-Garantie.
+          </p>
+          <div className="mt-12 flex flex-wrap items-center justify-center gap-4">
+            <Button
+              asChild
+              size="lg"
+              className="rounded-none bg-accent px-8 text-xs uppercase tracking-[0.25em] text-foreground transition-colors hover:bg-background hover:text-foreground"
+            >
+              <a href="#bundle">Bundle jetzt sichern</a>
+            </Button>
+            <a
+              href="#products"
+              className="text-xs uppercase tracking-[0.25em] text-background/70 underline-offset-8 transition-colors hover:text-accent hover:underline"
+            >
+              Erst einzeln testen →
+            </a>
+          </div>
+        </div>
+      </section>
+
       {/* FOOTER */}
       <footer id="kontakt" className="bg-background">
         <div className="mx-auto max-w-7xl px-6 py-20">
