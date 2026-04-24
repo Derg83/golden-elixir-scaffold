@@ -1,8 +1,12 @@
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import productCreatine from "@/assets/product-creatine.jpg";
 import productAshwagandha from "@/assets/product-ashwagandha.jpg";
 import productSpirulina from "@/assets/product-spirulina.jpg";
+import audienceProfessional from "@/assets/audience-professional.jpg";
+import audienceAthlete from "@/assets/audience-athlete.jpg";
+import audienceEnthusiast from "@/assets/audience-enthusiast.jpg";
 
 const products = [
   {
@@ -207,90 +211,55 @@ const Index = () => {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 gap-px bg-border md:grid-cols-3">
-            {/* Berufstätige */}
-            <div className="bg-background p-8 md:p-10">
-              <p className="font-mono text-[10px] uppercase tracking-[0.25em] text-accent">01 / Profis</p>
-              <h3 className="mt-6 font-display text-2xl font-light text-foreground">
-                Für Berufstätige
-              </h3>
-              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                Lange Tage, hohe Erwartungen, kein Raum für Nebel im Kopf.
-              </p>
-              <ul className="mt-8 space-y-4 text-sm text-foreground">
-                <li className="flex gap-3">
-                  <span className="font-mono text-[10px] text-muted-foreground">↳</span>
-                  <span><span className="text-foreground">Mentale Klarheit</span> für komplexe Entscheidungen unter Druck.</span>
-                </li>
-                <li className="flex gap-3">
-                  <span className="font-mono text-[10px] text-muted-foreground">↳</span>
-                  <span><span className="text-foreground">Stress-Resilienz</span> nach 10-Stunden-Tagen ohne Burnout-Spirale.</span>
-                </li>
-                <li className="flex gap-3">
-                  <span className="font-mono text-[10px] text-muted-foreground">↳</span>
-                  <span><span className="text-foreground">Stabile Energie</span> ohne den Kaffee-Crash am Nachmittag.</span>
-                </li>
-              </ul>
-              <p className="mt-8 border-t border-border pt-6 font-mono text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
-                Empfohlen: Kreatin · Ashwagandha
-              </p>
-            </div>
+          <div className="space-y-px bg-border">
+            {audiences.map((a, i) => (
+              <div key={a.id} className="grid grid-cols-1 gap-0 bg-background md:grid-cols-12">
+                <div className={`md:col-span-5 ${i % 2 === 1 ? "md:order-2" : ""}`}>
+                  <div className="aspect-[4/5] w-full overflow-hidden bg-surface md:aspect-auto md:h-full">
+                    <img
+                      src={a.image}
+                      alt={a.alt}
+                      loading="lazy"
+                      width={1024}
+                      height={1280}
+                      className="h-full w-full object-cover"
+                    />
+                  </div>
+                </div>
+                <div className="flex flex-col justify-center p-8 md:col-span-7 md:p-14">
+                  <p className="font-mono text-[10px] uppercase tracking-[0.25em] text-accent">
+                    {String(i + 1).padStart(2, "0")} / {a.kicker}
+                  </p>
+                  <h3 className="mt-6 font-display text-3xl font-light tracking-tight text-foreground md:text-4xl">
+                    {a.title}
+                  </h3>
+                  <p className="mt-3 max-w-lg text-sm leading-relaxed text-muted-foreground md:text-base">
+                    {a.intro}
+                  </p>
 
-            {/* Athleten */}
-            <div className="bg-background p-8 md:p-10">
-              <p className="font-mono text-[10px] uppercase tracking-[0.25em] text-accent">02 / Athleten</p>
-              <h3 className="mt-6 font-display text-2xl font-light text-foreground">
-                Für Athleten
-              </h3>
-              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                Wenn jede Wiederholung, jede Erholung, jeder Wettkampftag zählt.
-              </p>
-              <ul className="mt-8 space-y-4 text-sm text-foreground">
-                <li className="flex gap-3">
-                  <span className="font-mono text-[10px] text-muted-foreground">↳</span>
-                  <span><span className="text-foreground">Mehr Kraftleistung</span> durch klinisch dosiertes Kreatin-Monohydrat.</span>
-                </li>
-                <li className="flex gap-3">
-                  <span className="font-mono text-[10px] text-muted-foreground">↳</span>
-                  <span><span className="text-foreground">Schnellere Regeneration</span> zwischen Sessions und Wettkämpfen.</span>
-                </li>
-                <li className="flex gap-3">
-                  <span className="font-mono text-[10px] text-muted-foreground">↳</span>
-                  <span><span className="text-foreground">Cortisol im Griff</span> — weniger Übertraining, mehr Adaption.</span>
-                </li>
-              </ul>
-              <p className="mt-8 border-t border-border pt-6 font-mono text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
-                Empfohlen: Kreatin · Spirulina
-              </p>
-            </div>
+                  <Accordion type="single" collapsible className="mt-8 border-t border-border">
+                    {a.faqs.map((f, idx) => (
+                      <AccordionItem
+                        key={idx}
+                        value={`${a.id}-${idx}`}
+                        className="border-b border-border"
+                      >
+                        <AccordionTrigger className="py-5 text-left text-sm font-normal text-foreground hover:no-underline md:text-base">
+                          {f.q}
+                        </AccordionTrigger>
+                        <AccordionContent className="pb-5 text-sm leading-relaxed text-muted-foreground">
+                          {f.a}
+                        </AccordionContent>
+                      </AccordionItem>
+                    ))}
+                  </Accordion>
 
-            {/* Fitness Enthusiasten */}
-            <div className="bg-background p-8 md:p-10">
-              <p className="font-mono text-[10px] uppercase tracking-[0.25em] text-accent">03 / Enthusiasten</p>
-              <h3 className="mt-6 font-display text-2xl font-light text-foreground">
-                Für Fitness-Enthusiasten
-              </h3>
-              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                Du trainierst nicht für Medaillen — du trainierst, um besser zu leben.
-              </p>
-              <ul className="mt-8 space-y-4 text-sm text-foreground">
-                <li className="flex gap-3">
-                  <span className="font-mono text-[10px] text-muted-foreground">↳</span>
-                  <span><span className="text-foreground">Sichtbare Fortschritte</span> im Studio durch konsistente Versorgung.</span>
-                </li>
-                <li className="flex gap-3">
-                  <span className="font-mono text-[10px] text-muted-foreground">↳</span>
-                  <span><span className="text-foreground">Mehr Mikronährstoffe</span> für die, die nicht jeden Tag perfekt essen.</span>
-                </li>
-                <li className="flex gap-3">
-                  <span className="font-mono text-[10px] text-muted-foreground">↳</span>
-                  <span><span className="text-foreground">Besserer Schlaf</span> — die Basis jeder echten Transformation.</span>
-                </li>
-              </ul>
-              <p className="mt-8 border-t border-border pt-6 font-mono text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
-                Empfohlen: Spirulina · Ashwagandha
-              </p>
-            </div>
+                  <p className="mt-8 font-mono text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
+                    Empfohlen: {a.recommended}
+                  </p>
+                </div>
+              </div>
+            ))}
           </div>
         </div>
       </section>
