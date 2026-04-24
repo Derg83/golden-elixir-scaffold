@@ -177,17 +177,17 @@ const Index = () => {
               Edition 01 — Grundlagen
             </p>
             <h1 className="font-display text-5xl font-light leading-[1.05] tracking-tight text-foreground md:text-7xl lg:text-8xl">
-              Leistung,<br />
-              <span className="italic text-accent">neu definiert.</span>
+              One Stack.<br />
+              <span className="italic text-accent">Every Version of You.</span>
             </h1>
             <p className="mt-8 max-w-xl text-base leading-relaxed text-muted-foreground md:text-lg">
-              Drei essenzielle Supplements. Klinisch dosiert, kompromisslos formuliert.
-              Für alle, die ihre besten Stunden nicht dem Zufall überlassen.
+              Morgens im Gym. Tagsüber im Fokus. Abends in Regeneration.
+              Drei essenzielle Supplements für ein Leben in voller Auflösung — klinisch dosiert, kompromisslos formuliert.
             </p>
             <div className="mt-12 flex flex-wrap items-center gap-4">
               <Button
                 size="lg"
-                className="rounded-none bg-foreground px-8 text-xs uppercase tracking-[0.25em] text-background hover:bg-foreground/90"
+                className="rounded-none bg-foreground px-8 text-xs uppercase tracking-[0.25em] text-background transition-colors hover:bg-accent hover:text-foreground"
               >
                 Kollektion ansehen
               </Button>
@@ -276,13 +276,13 @@ const Index = () => {
       <section id="fuer-wen" className="border-b border-border/60">
         <div className="mx-auto max-w-7xl px-6 py-24 md:py-32">
           <div className="mb-16 max-w-2xl">
-            <p className="mb-4 text-xs uppercase tracking-[0.35em] text-muted-foreground">Für wen</p>
+            <p className="mb-4 text-xs uppercase tracking-[0.35em] text-muted-foreground">Built for the Full Day</p>
             <h2 className="font-display text-4xl font-light tracking-tight text-foreground md:text-5xl">
-              Drei Welten. <span className="italic text-accent">Ein Stack.</span>
+              Ein Tag. <span className="italic text-accent">Drei Facetten.</span>
             </h2>
             <p className="mt-6 text-base leading-relaxed text-muted-foreground">
-              Egal ob Konferenzraum, Trainingshalle oder Studio — die Grundlagen sind die gleichen.
-              Hier ist, warum sie für dich zählen.
+              Du trainierst am Morgen, lieferst am Mittag, regenerierst in der Nacht.
+              Kein anderer Mensch in jeder Phase — nur die beste Version von dir.
             </p>
           </div>
 
