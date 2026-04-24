@@ -8,37 +8,37 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    /* Premium dark editorial palette */
-    --background: 0 0% 4%;          /* #0A0A0A */
-    --foreground: 40 30% 92%;       /* warm bone */
+    /* Warm, einladende editorial palette */
+    --background: 38 30% 96%;        /* cremiges off-white */
+    --foreground: 25 20% 14%;        /* warmes holzkohle */
 
-    --surface: 36 12% 10%;          /* secondary dark surface */
-    --surface-foreground: 40 30% 92%;
+    --surface: 35 25% 92%;           /* sanftes sand */
+    --surface-foreground: 25 20% 14%;
 
-    --card: 36 12% 8%;
-    --card-foreground: 40 30% 92%;
+    --card: 38 30% 96%;
+    --card-foreground: 25 20% 14%;
 
-    --popover: 0 0% 6%;
-    --popover-foreground: 40 30% 92%;
+    --popover: 38 30% 97%;
+    --popover-foreground: 25 20% 14%;
 
-    --primary: 40 35% 88%;          /* bone / off-white */
-    --primary-foreground: 0 0% 4%;
+    --primary: 25 20% 14%;           /* dunkles warmes braun-schwarz */
+    --primary-foreground: 38 30% 96%;
 
-    --secondary: 36 12% 12%;
-    --secondary-foreground: 40 30% 92%;
+    --secondary: 35 25% 90%;
+    --secondary-foreground: 25 20% 14%;
 
-    --muted: 36 8% 14%;
-    --muted-foreground: 40 8% 60%;
+    --muted: 33 18% 88%;
+    --muted-foreground: 28 12% 38%;
 
-    --accent: 28 45% 55%;           /* warm tan accent */
-    --accent-foreground: 0 0% 4%;
+    --accent: 14 55% 52%;            /* sanfter terrakotta */
+    --accent-foreground: 38 30% 96%;
 
     --destructive: 0 62% 45%;
-    --destructive-foreground: 40 30% 92%;
+    --destructive-foreground: 38 30% 96%;
 
-    --border: 40 10% 18%;
-    --input: 40 10% 18%;
-    --ring: 40 35% 88%;
+    --border: 30 18% 82%;
+    --input: 30 18% 82%;
+    --ring: 25 20% 14%;
 
     --radius: 0.125rem;
 
