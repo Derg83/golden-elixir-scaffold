@@ -276,13 +276,13 @@ const Index = () => {
       <section id="fuer-wen" className="border-b border-border/60">
         <div className="mx-auto max-w-7xl px-6 py-24 md:py-32">
           <div className="mb-16 max-w-2xl">
-            <p className="mb-4 text-xs uppercase tracking-[0.35em] text-muted-foreground">Für wen</p>
+            <p className="mb-4 text-xs uppercase tracking-[0.35em] text-muted-foreground">Built for the Full Day</p>
             <h2 className="font-display text-4xl font-light tracking-tight text-foreground md:text-5xl">
-              Drei Welten. <span className="italic text-accent">Ein Stack.</span>
+              Ein Tag. <span className="italic text-accent">Drei Facetten.</span>
             </h2>
             <p className="mt-6 text-base leading-relaxed text-muted-foreground">
-              Egal ob Konferenzraum, Trainingshalle oder Studio — die Grundlagen sind die gleichen.
-              Hier ist, warum sie für dich zählen.
+              Du trainierst am Morgen, lieferst am Mittag, regenerierst in der Nacht.
+              Kein anderer Mensch in jeder Phase — nur die beste Version von dir.
             </p>
           </div>
 
