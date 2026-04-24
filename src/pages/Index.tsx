@@ -4,9 +4,6 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 import productCreatine from "@/assets/product-creatine.jpg";
 import productAshwagandha from "@/assets/product-ashwagandha.jpg";
 import productSpirulina from "@/assets/product-spirulina.jpg";
-import audienceProfessional from "@/assets/audience-professional.jpg";
-import audienceAthlete from "@/assets/audience-athlete.jpg";
-import audienceEnthusiast from "@/assets/audience-enthusiast.jpg";
 
 const products = [
   {
@@ -72,78 +69,24 @@ const benefits = [
   },
 ];
 
-const audiences = [
+const bundleIncludes = [
+  { name: "Kreatin Gummies", role: "Morgen — Kraft & Fokus", image: productCreatine },
+  { name: "Spirulina", role: "Mittag — Mikronährstoffe", image: productSpirulina },
+  { name: "Ashwagandha", role: "Abend — Ruhe & Regeneration", image: productAshwagandha },
+];
+
+const bundleFaqs = [
   {
-    id: "profis",
-    kicker: "Profis",
-    title: "Für Berufstätige",
-    intro:
-      "Lange Tage, hohe Erwartungen, kein Raum für Nebel im Kopf. Klarheit ist kein Luxus, sondern Werkzeug.",
-    image: audienceProfessional,
-    alt: "Professional am Schreibtisch im Büro",
-    recommended: "Kreatin · Ashwagandha",
-    faqs: [
-      {
-        q: "Hilft mir das wirklich gegen den Nachmittagscrash?",
-        a: "Ja. Kreatin unterstützt die ATP-Versorgung im Gehirn, was sich besonders bei mentaler Müdigkeit bemerkbar macht. In Kombination mit Ashwagandha bleibt das Cortisollevel stabiler — du hast weniger Energietäler.",
-      },
-      {
-        q: "Macht Ashwagandha mich nicht müde im Meeting?",
-        a: "Nein. Ashwagandha ist ein Adaptogen, kein Sedativum. Es senkt überhöhten Stress, ohne dich auszuknocken. Viele berichten von ruhigerem Fokus statt Schläfrigkeit.",
-      },
-      {
-        q: "Wann sollte ich es nehmen?",
-        a: "Kreatin morgens mit dem ersten Glas Wasser. Ashwagandha am Abend, etwa eine Stunde vor dem Schlaf — das verbessert auch die Schlafqualität.",
-      },
-    ],
+    q: "Was spare ich mit dem Bundle?",
+    a: "30 € gegenüber dem Einzelkauf. Statt 118 € zahlst du 88 € für den vollen 30-Tage-Stack — bei monatlichem Abo zusätzlich 10 % Rabatt.",
   },
   {
-    id: "athleten",
-    kicker: "Athleten",
-    title: "Für Athleten",
-    intro:
-      "Wenn jede Wiederholung, jede Erholung, jeder Wettkampftag zählt. Hier sind Grundlagen kein Beiwerk, sondern Pflicht.",
-    image: audienceAthlete,
-    alt: "Athlet beim Laufen mit Sportbrille",
-    recommended: "Kreatin · Spirulina",
-    faqs: [
-      {
-        q: "Bringt Kreatin auch für Ausdauersportler etwas?",
-        a: "Definitiv. Studien zeigen Vorteile bei Sprintphasen, Bergaufintervallen und der Erholung zwischen Einheiten. Selbst Marathonläufer profitieren von der besseren Glykogenspeicherung.",
-      },
-      {
-        q: "Warum Spirulina statt klassischem Multivitamin?",
-        a: "Spirulina liefert bioverfügbares Eisen, B-Vitamine und Antioxidantien in einer ganzheitlichen Matrix. Gerade bei hohem Trainingsvolumen ist die natürliche Form besser absorbierbar als isolierte Synthetika.",
-      },
-      {
-        q: "Ist es im Wettkampf erlaubt?",
-        a: "Ja. Alle Inhaltsstoffe sind WADA-konform und werden zusätzlich durch Drittpartei auf Verunreinigungen getestet. Jede Charge ist rückverfolgbar.",
-      },
-    ],
+    q: "Wie lange reicht ein Bundle?",
+    a: "Genau 30 Tage bei täglicher Einnahme aller drei Produkte nach Protokoll. Das Abo liefert pünktlich nach, bevor dir etwas ausgeht.",
   },
   {
-    id: "enthusiasten",
-    kicker: "Enthusiasten",
-    title: "Für Fitness-Enthusiasten",
-    intro:
-      "Du trainierst nicht für Medaillen — du trainierst, um besser zu leben. Energie, Schlaf, Regeneration: die Basis für alles andere.",
-    image: audienceEnthusiast,
-    alt: "Person bei Yoga-Meditation zuhause",
-    recommended: "Spirulina · Ashwagandha",
-    faqs: [
-      {
-        q: "Brauche ich das, wenn ich nur 3-mal pro Woche trainiere?",
-        a: "Gerade dann. Wer nicht 24/7 optimiert, profitiert am meisten von einer soliden Basis. Spirulina deckt Lücken in der Ernährung, Ashwagandha hilft bei Schlaf und Regeneration zwischen den Einheiten.",
-      },
-      {
-        q: "Wie schnell merke ich etwas?",
-        a: "Schlafqualität oft in der ersten Woche. Energie- und Stimmungseffekte nach 2–4 Wochen. Trainingsleistung mit Kreatin nach etwa 14 Tagen konsistenter Einnahme.",
-      },
-      {
-        q: "Kann ich alle drei kombinieren?",
-        a: "Ja, sie sind genau dafür entwickelt. Keine Wechselwirkungen, klare Dosierungen. Viele unserer Kunden nehmen den kompletten Stack als tägliche Routine.",
-      },
-    ],
+    q: "Kann ich das Abo jederzeit pausieren?",
+    a: "Jederzeit pausieren, anpassen oder kündigen — direkt im Konto, ohne E-Mail an den Support, ohne versteckte Bedingungen.",
   },
 ];
 
@@ -272,69 +215,98 @@ const Index = () => {
         </div>
       </section>
 
-      {/* AUDIENCES */}
-      <section id="fuer-wen" className="border-b border-border/60">
+      {/* BUNDLE OFFER */}
+      <section id="bundle" className="border-b border-border/60 bg-surface">
         <div className="mx-auto max-w-7xl px-6 py-24 md:py-32">
-          <div className="mb-16 max-w-2xl">
-            <p className="mb-4 text-xs uppercase tracking-[0.35em] text-muted-foreground">Built for the Full Day</p>
-            <h2 className="font-display text-4xl font-light tracking-tight text-foreground md:text-5xl">
-              Ein Tag. <span className="italic text-accent">Drei Facetten.</span>
-            </h2>
-            <p className="mt-6 text-base leading-relaxed text-muted-foreground">
-              Du trainierst am Morgen, lieferst am Mittag, regenerierst in der Nacht.
-              Kein anderer Mensch in jeder Phase — nur die beste Version von dir.
-            </p>
-          </div>
-
-          <div className="space-y-px bg-border">
-            {audiences.map((a, i) => (
-              <div key={a.id} className="grid grid-cols-1 gap-0 bg-background md:grid-cols-12">
-                <div className={`md:col-span-5 ${i % 2 === 1 ? "md:order-2" : ""}`}>
-                  <div className="aspect-[4/5] w-full overflow-hidden bg-surface md:aspect-auto md:h-full">
+          <div className="grid grid-cols-1 gap-16 md:grid-cols-12 md:gap-20">
+            {/* LEFT — Visual stack */}
+            <div className="md:col-span-6">
+              <div className="grid grid-cols-3 gap-px bg-border">
+                {bundleIncludes.map((item) => (
+                  <div key={item.name} className="aspect-[3/4] overflow-hidden bg-background">
                     <img
-                      src={a.image}
-                      alt={a.alt}
+                      src={item.image}
+                      alt={item.name}
                       loading="lazy"
-                      width={1024}
-                      height={1280}
                       className="h-full w-full object-cover"
                     />
                   </div>
-                </div>
-                <div className="flex flex-col justify-center p-8 md:col-span-7 md:p-14">
-                  <p className="font-mono text-[10px] uppercase tracking-[0.25em] text-accent">
-                    {String(i + 1).padStart(2, "0")} / {a.kicker}
-                  </p>
-                  <h3 className="mt-6 font-display text-3xl font-light tracking-tight text-foreground md:text-4xl">
-                    {a.title}
-                  </h3>
-                  <p className="mt-3 max-w-lg text-sm leading-relaxed text-muted-foreground md:text-base">
-                    {a.intro}
-                  </p>
-
-                  <Accordion type="single" collapsible className="mt-8 border-t border-border">
-                    {a.faqs.map((f, idx) => (
-                      <AccordionItem
-                        key={idx}
-                        value={`${a.id}-${idx}`}
-                        className="border-b border-border"
-                      >
-                        <AccordionTrigger className="py-5 text-left text-sm font-normal text-foreground hover:no-underline md:text-base">
-                          {f.q}
-                        </AccordionTrigger>
-                        <AccordionContent className="pb-5 text-sm leading-relaxed text-muted-foreground">
-                          {f.a}
-                        </AccordionContent>
-                      </AccordionItem>
-                    ))}
-                  </Accordion>
-
-                  <p className="mt-8 font-mono text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
-                    Empfohlen: {a.recommended}
-                  </p>
-                </div>
+                ))}
               </div>
-            ))}
+              <div className="mt-px grid grid-cols-3 gap-px bg-border">
+                {bundleIncludes.map((item) => (
+                  <div key={item.name} className="bg-background p-4 md:p-5">
+                    <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-accent">
+                      {item.role.split(" — ")[0]}
+                    </p>
+                    <p className="mt-2 text-xs leading-snug text-muted-foreground md:text-sm">
+                      {item.role.split(" — ")[1]}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            {/* RIGHT — Offer */}
+            <div className="flex flex-col justify-center md:col-span-6">
+              <p className="mb-6 text-xs uppercase tracking-[0.35em] text-muted-foreground">
+                Edition Bundle — 30 Tage
+              </p>
+              <h2 className="font-display text-4xl font-light leading-[1.05] tracking-tight text-foreground md:text-6xl">
+                Der komplette <br />
+                <span className="italic text-accent">Tagesstack.</span>
+              </h2>
+              <p className="mt-8 max-w-lg text-base leading-relaxed text-muted-foreground">
+                Kreatin am Morgen, Spirulina am Mittag, Ashwagandha am Abend.
+                Ein durchdachtes Protokoll für 30 Tage — als Bundle 30 € günstiger
+                als der Einzelkauf.
+              </p>
+
+              <div className="mt-10 border-t border-border pt-8">
+                <div className="flex items-baseline gap-4">
+                  <p className="font-display text-5xl font-light text-foreground md:text-6xl">
+                    88 €
+                  </p>
+                  <p className="font-mono text-sm text-muted-foreground line-through">
+                    118 €
+                  </p>
+                  <span className="ml-auto border border-accent/40 px-3 py-1 font-mono text-[10px] uppercase tracking-[0.2em] text-accent">
+                    − 30 € sparen
+                  </span>
+                </div>
+                <p className="mt-3 font-mono text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
+                  Im Abo: 79,20 € / Monat · jederzeit kündbar
+                </p>
+              </div>
+
+              <div className="mt-10 flex flex-wrap items-center gap-4">
+                <Button
+                  size="lg"
+                  className="rounded-none bg-foreground px-8 text-xs uppercase tracking-[0.25em] text-background transition-colors hover:bg-accent hover:text-foreground"
+                >
+                  Bundle kaufen
+                </Button>
+                <a
+                  href="#products"
+                  className="text-xs uppercase tracking-[0.25em] text-muted-foreground underline-offset-8 transition-colors hover:text-foreground hover:underline"
+                >
+                  Einzeln ansehen →
+                </a>
+              </div>
+
+              <Accordion type="single" collapsible className="mt-12 border-t border-border">
+                {bundleFaqs.map((f, idx) => (
+                  <AccordionItem key={idx} value={`bundle-${idx}`} className="border-b border-border">
+                    <AccordionTrigger className="py-5 text-left text-sm font-normal text-foreground hover:no-underline md:text-base">
+                      {f.q}
+                    </AccordionTrigger>
+                    <AccordionContent className="pb-5 text-sm leading-relaxed text-muted-foreground">
+                      {f.a}
+                    </AccordionContent>
+                  </AccordionItem>
+                ))}
+              </Accordion>
+            </div>
           </div>
         </div>
       </section>
