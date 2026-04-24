@@ -193,6 +193,108 @@ const Index = () => {
         </div>
       </section>
 
+      {/* AUDIENCES */}
+      <section id="fuer-wen" className="border-b border-border/60">
+        <div className="mx-auto max-w-7xl px-6 py-24 md:py-32">
+          <div className="mb-16 max-w-2xl">
+            <p className="mb-4 text-xs uppercase tracking-[0.35em] text-muted-foreground">Für wen</p>
+            <h2 className="font-display text-4xl font-light tracking-tight text-foreground md:text-5xl">
+              Drei Welten. <span className="italic text-accent">Ein Stack.</span>
+            </h2>
+            <p className="mt-6 text-base leading-relaxed text-muted-foreground">
+              Egal ob Konferenzraum, Trainingshalle oder Studio — die Grundlagen sind die gleichen.
+              Hier ist, warum sie für dich zählen.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 gap-px bg-border md:grid-cols-3">
+            {/* Berufstätige */}
+            <div className="bg-background p-8 md:p-10">
+              <p className="font-mono text-[10px] uppercase tracking-[0.25em] text-accent">01 / Profis</p>
+              <h3 className="mt-6 font-display text-2xl font-light text-foreground">
+                Für Berufstätige
+              </h3>
+              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                Lange Tage, hohe Erwartungen, kein Raum für Nebel im Kopf.
+              </p>
+              <ul className="mt-8 space-y-4 text-sm text-foreground">
+                <li className="flex gap-3">
+                  <span className="font-mono text-[10px] text-muted-foreground">↳</span>
+                  <span><span className="text-foreground">Mentale Klarheit</span> für komplexe Entscheidungen unter Druck.</span>
+                </li>
+                <li className="flex gap-3">
+                  <span className="font-mono text-[10px] text-muted-foreground">↳</span>
+                  <span><span className="text-foreground">Stress-Resilienz</span> nach 10-Stunden-Tagen ohne Burnout-Spirale.</span>
+                </li>
+                <li className="flex gap-3">
+                  <span className="font-mono text-[10px] text-muted-foreground">↳</span>
+                  <span><span className="text-foreground">Stabile Energie</span> ohne den Kaffee-Crash am Nachmittag.</span>
+                </li>
+              </ul>
+              <p className="mt-8 border-t border-border pt-6 font-mono text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
+                Empfohlen: Kreatin · Ashwagandha
+              </p>
+            </div>
+
+            {/* Athleten */}
+            <div className="bg-background p-8 md:p-10">
+              <p className="font-mono text-[10px] uppercase tracking-[0.25em] text-accent">02 / Athleten</p>
+              <h3 className="mt-6 font-display text-2xl font-light text-foreground">
+                Für Athleten
+              </h3>
+              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                Wenn jede Wiederholung, jede Erholung, jeder Wettkampftag zählt.
+              </p>
+              <ul className="mt-8 space-y-4 text-sm text-foreground">
+                <li className="flex gap-3">
+                  <span className="font-mono text-[10px] text-muted-foreground">↳</span>
+                  <span><span className="text-foreground">Mehr Kraftleistung</span> durch klinisch dosiertes Kreatin-Monohydrat.</span>
+                </li>
+                <li className="flex gap-3">
+                  <span className="font-mono text-[10px] text-muted-foreground">↳</span>
+                  <span><span className="text-foreground">Schnellere Regeneration</span> zwischen Sessions und Wettkämpfen.</span>
+                </li>
+                <li className="flex gap-3">
+                  <span className="font-mono text-[10px] text-muted-foreground">↳</span>
+                  <span><span className="text-foreground">Cortisol im Griff</span> — weniger Übertraining, mehr Adaption.</span>
+                </li>
+              </ul>
+              <p className="mt-8 border-t border-border pt-6 font-mono text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
+                Empfohlen: Kreatin · Spirulina
+              </p>
+            </div>
+
+            {/* Fitness Enthusiasten */}
+            <div className="bg-background p-8 md:p-10">
+              <p className="font-mono text-[10px] uppercase tracking-[0.25em] text-accent">03 / Enthusiasten</p>
+              <h3 className="mt-6 font-display text-2xl font-light text-foreground">
+                Für Fitness-Enthusiasten
+              </h3>
+              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                Du trainierst nicht für Medaillen — du trainierst, um besser zu leben.
+              </p>
+              <ul className="mt-8 space-y-4 text-sm text-foreground">
+                <li className="flex gap-3">
+                  <span className="font-mono text-[10px] text-muted-foreground">↳</span>
+                  <span><span className="text-foreground">Sichtbare Fortschritte</span> im Studio durch konsistente Versorgung.</span>
+                </li>
+                <li className="flex gap-3">
+                  <span className="font-mono text-[10px] text-muted-foreground">↳</span>
+                  <span><span className="text-foreground">Mehr Mikronährstoffe</span> für die, die nicht jeden Tag perfekt essen.</span>
+                </li>
+                <li className="flex gap-3">
+                  <span className="font-mono text-[10px] text-muted-foreground">↳</span>
+                  <span><span className="text-foreground">Besserer Schlaf</span> — die Basis jeder echten Transformation.</span>
+                </li>
+              </ul>
+              <p className="mt-8 border-t border-border pt-6 font-mono text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
+                Empfohlen: Spirulina · Ashwagandha
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* TESTIMONIAL STRIP */}
       <section className="border-b border-border/60 bg-surface">
         <div className="mx-auto max-w-5xl px-6 py-24 text-center md:py-32">
