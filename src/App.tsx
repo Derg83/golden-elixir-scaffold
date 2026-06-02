@@ -8,6 +8,7 @@ import NotFound from "./pages/NotFound.tsx";
 import ProductDetail from "./pages/ProductDetail.tsx";
 import Bundle from "./pages/Bundle.tsx";
 import Checkout from "./pages/Checkout.tsx";
+import WinningAds from "./pages/WinningAds.tsx";
 
 const queryClient = new QueryClient();
 
@@ -22,6 +23,7 @@ const App = () => (
           <Route path="/product/:slug" element={<ProductDetail />} />
           <Route path="/bundle" element={<Bundle />} />
           <Route path="/checkout" element={<Checkout />} />
+          <Route path="/winning-ads" element={<WinningAds />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
