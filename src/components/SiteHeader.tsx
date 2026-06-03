@@ -34,6 +34,9 @@ export const SiteHeader = () => {
             <Link to="/#science" className="transition-colors hover:text-foreground">
               Wissenschaft
             </Link>
+            <Link to="/winning-ads" className="transition-colors hover:text-foreground text-accent">
+              Winning Ads
+            </Link>
             <Link to="/#kontakt" className="transition-colors hover:text-foreground">
               Kontakt
             </Link>
